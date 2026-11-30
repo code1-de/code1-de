@@ -10,6 +10,8 @@ C++, Python and Rust; Now with a focus on agentic AI in software development.
 - **[grobx](https://github.com/code1-de/grobx)** — reduced Gröbner bases over GF(p) and the
   rationals, in Rust. Written by Claude Code in an agentic loop straight from the research papers,
   and 4× to 6× faster than Maple and msolve. → [grobx.com](https://grobx.com)
+- **[grobx-probe](https://github.com/code1-de/grobx-probe)** — a speed probe in Rust: one fixed
+  Gröbner basis computation, to compare the base speed of different systems.
 - **[blobpm](https://github.com/code1-de/blobpm)** — lightweight package manager for Windows, in
   Rust.
 - **[mitm-ssh-mcp](https://github.com/code1-de/mitm-ssh-mcp)** — MCP server that records Claude's
