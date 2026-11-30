@@ -14,6 +14,8 @@ C++, Python and Rust; Now with a focus on agentic AI in software development.
   Gröbner basis computation, to compare the base speed of different systems.
 - **[grobx-magma-speed](https://github.com/code1-de/grobx-magma-speed)** — times Magma's
   `GroebnerBasis` on grobx's benchmark instances.
+- **[flint-mpoly](https://github.com/code1-de/flint-mpoly)** — a small safe Rust wrapper of
+  [FLINT](https://flintlib.org/)'s multivariate polynomials over the rationals and GF(p).
 - **[blobpm](https://github.com/code1-de/blobpm)** — lightweight package manager for Windows, in
   Rust.
 - **[mitm-ssh-mcp](https://github.com/code1-de/mitm-ssh-mcp)** — MCP server that records Claude's
