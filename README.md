@@ -7,6 +7,8 @@ C++, Python and Rust; Now with a focus on agentic AI in software development.
 
 ## Projects
 
+### Mathematics
+
 - **[grobx](https://github.com/code1-de/grobx)** — reduced Gröbner bases over GF(p) and the
   rationals, in Rust. Written by Claude Code in an agentic loop straight from the research papers,
   and 7× faster than Maple, msolve, or Macaulay2. → [grobx.com](https://grobx.com)
@@ -16,6 +18,9 @@ C++, Python and Rust; Now with a focus on agentic AI in software development.
   `GroebnerBasis` on grobx's benchmark instances.
 - **[flint-mpoly](https://github.com/code1-de/flint-mpoly)** — a small safe Rust wrapper of
   [FLINT](https://flintlib.org/)'s multivariate polynomials over the rationals and GF(p).
+
+### Other
+
 - **[blobpm](https://github.com/code1-de/blobpm)** — lightweight package manager for Windows, in
   Rust.
 - **[mitm-ssh-mcp](https://github.com/code1-de/mitm-ssh-mcp)** — MCP server that records Claude's
